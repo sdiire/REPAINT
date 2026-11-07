@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "5.7",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -15,15 +15,6 @@
 		{
 			"Name": "OpenXRHandTracking",
 			"Enabled": true
-		},
-		{
-			"Name": "PICOController",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Linux",
-				"Android"
-			]
 		}
 	],
 	"TargetPlatforms": [
